@@ -13,19 +13,21 @@ engine: pi
 strict: true
 network:
   allowed:
-    - github.blog
+    - defaults
+    - github
+    - blog.github.com
     - anthropic.com
     - claude.com
     - openai.com
     - globalai.community
     - youtube.com
-    
+
 tools:
   github:
     mode: gh-proxy
     toolsets: [repos, pull_requests]
   web-fetch:
-  bash: [cat, ls, find, grep, wc, date, mkdir, curl, gh]
+  bash: [cat, ls, find, grep, wc, date, mkdir, curl, gh, cp, git]
 safe-outputs:
   create-pull-request:
     title-prefix: "[newsletter] "
@@ -69,7 +71,7 @@ Copy the template into the edition file and change only the content between
 `<!-- News Section -->` and `<!-- Social Section -->`, using the item markup
 in `process.md`. Escape text and attribute values appropriately. Preserve
 everything outside the news section exactly as in the template. Update the
-`Ediciones Publicadas` section of `README.md` with a relative link to the new
+`Published Editions` section of `README.md` with a relative link to the new
 file, retaining existing entries and encoding spaces in the link.
 
 Validate that the edition has exactly four news items, each with a verified
