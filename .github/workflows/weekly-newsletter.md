@@ -36,7 +36,7 @@ safe-outputs:
     max: 1
     fallback-as-issue: false
     allowed-files:
-      - "README.md"
+      - "newsletter-editions.md"
       - "page/**/*.html"
 ---
 
@@ -71,12 +71,12 @@ Copy the template into the edition file and change only the content between
 `<!-- News Section -->` and `<!-- Social Section -->`, using the item markup
 in `process.md`. Escape text and attribute values appropriately. Preserve
 everything outside the news section exactly as in the template. Update the
-`Published Editions` section of `README.md` with a relative link to the new
+`Published Editions` section of `newsletter-editions.md` with a relative link to the new
 file, retaining existing entries and encoding spaces in the link.
 
 Validate that the edition has exactly four news items, each with a verified
 original link, image, title, and summary; confirm the rest of the template is
-unchanged and the README link resolves to the new file. Then use
+unchanged and the edition index link resolves to the new file. Then use
 git to commit only those two files locally, and use `create-pull-request` to
 propose them together. Include the edition filename in the PR title, summarize
 the edition, and list the four source links in the PR body. Do not push or

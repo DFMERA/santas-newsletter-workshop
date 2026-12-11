@@ -45,7 +45,7 @@ https://img.youtube.com/vi/{VIDEO ID}/hqdefault.jpg
 
 - Validate that the file contains the 4 added news items.
 
-### Update README.md.
+### Update newsletter-editions.md.
 
-- Once the HTML file of the newsletter is generated, it must be uploaded to the corresponding `main` branch in the GitHub repository.
-- Update the `README.md` file to reflect the new edition of the newsletter in the corresponding section.
+- Propose the generated HTML file and the edition index together in a pull request targeting `main`.
+- Add a relative link to the new edition under `Published Editions` in `newsletter-editions.md`.
