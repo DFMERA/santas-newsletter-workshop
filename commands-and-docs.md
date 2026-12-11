@@ -29,7 +29,13 @@ https://docs.github.com/en/copilot/how-tos/github-agentic-workflows/creating-git
 Create a personal access token
 https://github.github.com/gh-aw/reference/auth/#copilot_github_token
 
-Example prompt:
+Example prompts:
+
 ```
-/agentic-workflows create a new workflow to generate a weekly newsletter edition following `proceso.md`. The workflow will run mondays 9am and will create the HTML in `page/` and update `README.md` with the new edition and will create a new Pull Request
+/agentic-workflows create a new workflow to generate a weekly newsletter edition following `process.md`. The workflow will run mondays 9am and will create the HTML in `page/` and update `README.md` with the new edition and will create a new Pull Request
+```
+
+```
+Create a workflow for GitHub Agentic Workflows using https://raw.githubusercontent.com/github/gh-aw/main/create.md
+create a new workflow to generate a weekly newsletter edition following `proceso.md`. The workflow will run mondays 9am and will create the HTML in `page/` and update `README.md` with the new edition and will create a new Pull Request
 ```
