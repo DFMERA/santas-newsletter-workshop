@@ -18,6 +18,8 @@ network:
     - claude.com
     - openai.com
     - globalai.community
+    - youtube.com
+    
 tools:
   github:
     mode: gh-proxy
