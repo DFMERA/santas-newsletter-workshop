@@ -4,3 +4,5 @@ Join us at the North Pole to turn a news guideline into a polished, ready-to-sen
 ![Festive Tech Calendar Logo](festive-tech-calendar-logo.png)
 
 ## Published Editions
+
+- [News Dec 2026 1](page/2026/dec/News%20Dec%202026%201.html)
